@@ -16,5 +16,11 @@ HTTPS provides encrypted communication between browsers and web servers.
 5. Port
 A port identifies a specific communication endpoint on a device.
 
+6. MAC Address
+A MAC address is a unique hardware address assigned to a network interface.
+
+7.Router 
+A router connects different networks and forwards data between them.
+
 My next goal:
 Learn how DNS and IP addresses work.
