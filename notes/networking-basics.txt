@@ -1,0 +1,20 @@
+CYBERSECUTITY LEARNING
+Topics: Networking Basics
+
+1. IP Address 
+An IP Address identifies a device on a network.
+
+2. DNS
+DNS translates domain names into IP addresses.
+
+3. HTTP
+HTTP is a protocol used for communication between web browsers and web services.
+
+4. HTTPS
+HTTPS provides encrypted communication between browsers and web servers.
+
+5. Port
+A port identifies a specific communication endpoint on a device.
+
+My next goal:
+Learn how DNS and IP addresses work.
