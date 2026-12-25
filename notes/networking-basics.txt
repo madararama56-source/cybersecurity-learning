@@ -19,8 +19,33 @@ A port identifies a specific communication endpoint on a device.
 6. MAC Address
 A MAC address is a unique hardware address assigned to a network interface.
 
-7.Router 
+7. Router 
 A router connects different networks and forwards data between them.
 
 My next goal:
 Learn how DNS and IP addresses work.
+
+1. ns lookup google.com
+Asks DNS for the IP addresses of a name.
+uses: check which IP a websites has.
+
+2. ipconfig
+Shows my computer's network details.
+IPv4 Address = my laptop (192.168.1.6)
+Default Gateway = my router (192.168.1.1)
+
+
+3. ping google.com
+Sends smalls messages and waits for replies.
+
+uses: check if i can reach a device, and how fast.
+lost 0 = all messages got replies.
+
+
+ms = time taken (lower is faster).
+
+Note: some device block ping, so no reply does not automatically mean it is off.
+
+4. tracert google.com
+Shows the routers (hops) on the way to a website.
+use: find where a connection is slow or stops.
